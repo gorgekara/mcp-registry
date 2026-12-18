@@ -1,0 +1,16 @@
+name: screenery
+type: remote
+meta:
+  category: development
+  tags:
+    - design
+    - frontend
+    - templates
+    - remote
+about:
+  title: Screenery
+  description: Search UI templates, components and animations, then fetch their HTML, CSS and JavaScript source code.
+  icon: https://screeneryui.com/assets/icon/icon.svg
+remote:
+  transport_type: streamable-http
+  url: https://screeneryui.com/mcp
